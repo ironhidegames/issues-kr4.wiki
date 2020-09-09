@@ -1,5 +1,18 @@
 * Changelog - KRV PC
 
+** 1.9.9.4-DEBUG / 2020-09-09
+- fixes cigumo/krvi#58 - hero ultimate: pointer decal type
+- fixes cigumo/krvi#45 - show level number in level select view
+- fixes cigumo/krvi#56 - hero_asra: spiderbite attack sfx delay
+- fixes cigumo/krvi#62 - map: objects missing
+- fixes cigumo/krvi#63 - pc: button hover not fitting in level select, hero room, tower room
+- fixes cigumo/krvi#59 - achievements: supreme defender and peerless defender count elite stages
+- fixes cigumo/krvi#61 - Wave call button spamming
+- fixes cigumo/krvi#57 - volume settings are discarded on game exit
+- fixes cigumo/krvi#54 - pc: fixes typo
+- pc: encyclopedia details adjustments
+- pc: adds architecture and debug flags to version in launcher screen
+
 ** 1.9.9.3-DEBUG / 2020-09-04
 - pc: defaults texture quality to SD for screens with 1080 or less height on first launch
 - fixes cigumo/krvi#51 - stage 16: brea cannon tower block hover is wrong
