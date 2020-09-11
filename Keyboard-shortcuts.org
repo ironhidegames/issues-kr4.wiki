@@ -1,6 +1,6 @@
 * Manually configure keyboard shortcuts
 
-Manually edit config.plist file in your save game dir with a text editor and change the value of each shortcut to the values in the table below. 
+Manually edit config.plist file in your save game dir with a text editor and add a new dict called shortcuts, and map each shortcut name to the values of the keys in the table below. 
 
 Available key bindings: 
 
@@ -10,14 +10,19 @@ Available key bindings:
  - key_hero_1 : main hero rally point change, defaults to 4
  - key_wave : send next wave, defaults to w
 
-What follows is an example mapping power 1 to Q and power 2 to W keys. 
+What follows is an example mapping power 1 to Q, power 2 to W and power 3 to E keys.
 
 #+BEGIN_EXAMPLE
 ...
-	<key>key_pow_1</key>
-	<integer>140</integer>
-	<key>key_pow_2</key>
-	<integer>146</integer>
+	<key>shortcuts</key>
+	<dict>
+		<key>key_pow_1</key>
+		<integer>140</integer>
+		<key>key_pow_2</key>
+		<integer>146</integer>
+		<key>key_pow_3</key>
+		<integer>128</integer>
+	</dict>
 ...
 #+END_EXAMPLE
 
