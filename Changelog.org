@@ -1,6 +1,6 @@
 * Changelog - KRV PC
 
-** 1.9.9.5.8 / 2020-09-11
+** 1.9.9.5 / 2020-09-11
 - pc: adds configurable keyboard shortcuts
 - pc: fixes missing textures for levels 14 and 16 crashing on launch
 - pc: fixes demo url opening in steam overlay
