@@ -1,6 +1,6 @@
 * Manually configure keyboard shortcuts
 
-Manually edit config.plist file in your save game dir with a text editor and add a new dict called shortcuts, and map each shortcut name to the values of the keys in the table below. 
+Manually edit config.plist file in your save game dir with a text editor and add a new dict called shortcuts, and map each shortcut name to the values of the keys in the table below. Close the game before editing the file. 
 
 Available key bindings: 
 
