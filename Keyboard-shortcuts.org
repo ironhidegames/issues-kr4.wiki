@@ -10,7 +10,7 @@ Available key bindings:
  - key_hero_1 : main hero rally point change, defaults to 4
  - key_wave : send next wave, defaults to w
 
-What follows is an example mapping power 1 to Q, power 2 to W and power 3 to E keys.
+What follows is an example mapping power 1 to Q, power 2 to W and power 3 to E, and next wave to TAB keys.
 
 #+BEGIN_EXAMPLE
 ...
@@ -22,6 +22,8 @@ What follows is an example mapping power 1 to Q, power 2 to W and power 3 to E k
 		<integer>146</integer>
 		<key>key_pow_3</key>
 		<integer>128</integer>
+		<key>key_wave</key>
+		<integer>8</integer>
 	</dict>
 ...
 #+END_EXAMPLE
