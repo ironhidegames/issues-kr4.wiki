@@ -10,15 +10,14 @@ Available key bindings:
  - key_hero_1 : main hero rally point change, defaults to 4
  - key_wave : send next wave, defaults to w
 
-This is the portion of the file where the values are:
+What follows is an example mapping power 1 to Q and power 2 to W keys. 
 
 #+BEGIN_EXAMPLE
 ...
 	<key>key_pow_1</key>
-	<integer>81</integer>
+	<integer>140</integer>
 	<key>key_pow_2</key>
-	<integer>82</integer>
-	<key>key_pow_3</key>
+	<integer>146</integer>
 ...
 #+END_EXAMPLE
 
