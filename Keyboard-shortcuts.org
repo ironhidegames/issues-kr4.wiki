@@ -1,6 +1,6 @@
 * Manually configure keyboard shortcuts
 
-Manually edit config.plist file in your save game dir and change the value of each shortcut to the values in the table below. 
+Manually edit config.plist file in your save game dir with a text editor and change the value of each shortcut to the values in the table below. 
 
 Available key bindings: 
 
@@ -10,20 +10,16 @@ Available key bindings:
  - key_hero_1 : main hero rally point change, defaults to 4
  - key_wave : send next wave, defaults to w
 
+This is the portion of the file where the values are:
+
 #+BEGIN_EXAMPLE
-<dict>
+...
 	<key>key_pow_1</key>
-	<integer>144</integer>
+	<integer>81</integer>
 	<key>key_pow_2</key>
-	<integer>150</integer>
+	<integer>82</integer>
 	<key>key_pow_3</key>
-	<integer>132</integer>
-	<key>key_hero_1</key>
-	<integer>145</integer>
-	<key>key_wave</key>
-	<integer>128</integer>
-</dict>
-</plist>
+...
 #+END_EXAMPLE
 
 
