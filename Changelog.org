@@ -1,5 +1,16 @@
 * Changelog - KRV PC
 
+** 1.9.9.5.8 / 2020-09-11
+- pc: adds configurable keyboard shortcuts
+- pc: fixes missing textures for levels 14 and 16 crashing on launch
+- pc: fixes demo url opening in steam overlay
+- pc: substracts 3 for halloween levels as china update is not published yet
+- pc/stage02: fixes chain object position
+- fixes cigumo/krvi#69 - enemy description errors (veruk, sapper, asra, tramis)
+- fixes cigumo/krvi#66 - hero and tower room initial tips positions
+- fixes cigumo/krvi#67 - hero initial positions stages 2, 17, 20, 21, 22
+- fixes cigumo/krvi#68 - stage 13 trees
+
 ** 1.9.9.4-DEBUG / 2020-09-09
 - fixes cigumo/krvi#58 - hero ultimate: pointer decal type
 - fixes cigumo/krvi#45 - show level number in level select view
