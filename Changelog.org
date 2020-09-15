@@ -1,4 +1,16 @@
 * Changelog - KRV PC
+** 1.9.9.7.10 / 2020-09-15
+- pc: stage 17 background details
+- pc: fixes crash with keys and comic
+- fixes cigumo/krvi#26 - ! mark doesn't disappear from the achievements icon.
+- fixes cigumo/krvi#37 - not fully refunding on selling towers before the battle
+- mitigates cigumo/krvi#52 - small vertical scroll in many resolutions
+- fixes cigumo/krvi#89 - map/options: align difficulty and main menu buttons
+- fixes cigumo/krvi#92 - tutorial: hero key is available in the tutorial before the hero appears
+- fixes cigumo/krvi#90 - Beresad ult displays incorrectly #90
+- fixes cigumo/krvi#91 - eiskalt hero spell crashes the game in denas stage
+- fixes cigumo/krvi#53 - after launcher and before splash the window blocks and leaves artifact
+
 ** 1.9.9.6.9 / 2020-09-14
 - fixes cigumo/krvi#86 - closing difficulty screen might leave map buttons hidden
 - fixes cigumo/krvi#87 - launcher: first launch select native resolution of main display
