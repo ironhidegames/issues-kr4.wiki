@@ -1,4 +1,19 @@
 * Changelog - KRV PC
+** 1.9.9.6.9 / 2020-09-14
+- fixes cigumo/krvi#86 - closing difficulty screen might leave map buttons hidden
+- fixes cigumo/krvi#87 - launcher: first launch select native resolution of main display
+- fixes cigumo/krvi#85 - disable in-game key shortcuts while cutscenes are playing
+- fixes cigumo/krvi#71 - stage 16 extended exits and hero rally /AerisDraco
+- fixes cigumo/krvi#64 - Rotten-Rooted tower shows the rally pointer when selected.
+- fixes cigumo/krvi#83 - Difficulty changes and screen darkening
+- fixes cigumo/krvi#81 - disable sounds in tower room skill hover, changes encyclopedia item click sound
+- pc: localizes launcher screen
+- fixes cigumo/krvi#79 - notifications: can't be closed with esc key
+- fixes cigumo/krvi#78 - comics: key to skip does not work
+- fixes cigumo/krvi#73 - dark_army_melting_furnace_tower_lvl4 ignore_armor_points for burning fuel attack
+- fixes cigumo/krvi#74 - Hero Room description text stays dark after hovering out of skill
+- fixes cigumo/krvi#73 - dark_army_melting_furnace_tower_lvl4 - ignore_armor_points
+- excludes dummy flags from stars, heroic and iron counts
 
 ** 1.9.9.5 / 2020-09-11
 - pc: adds configurable keyboard shortcuts
