@@ -1,4 +1,23 @@
 * Changelog - KRV PC
+** 1.9.9.8.11 / 2020-09-17
+- pc: fixes launcher language not picked up correctly from config file
+- fixes cigumo/krvi#102 - Stables/Armory on Stage 15 not working
+- fixes cigumo/krvi#107 - unlock data persists when switching slot
+- fixes cigumo/krvi#106 - sort encyclopedia enemies according to their appearance order
+- fixes cigumo/krvi#103 - sfx hover de torres y wave icon
+- fixes cigumo/krvi#93 - sapos stages corrections
+- fixes cigumo/krvi#99 - stage 0 paths should be deactivated behind castle
+- fixes cigumo/krvi#101 - low quality windows icon
+- fixes cigumo/krvi#98 - tower room unlocked tower button glow alignment
+- fixes cigumo/krvi#98 - disable hovering of covered buttons
+- fixes cigumo/krvi#34 - "done" button is absent from room menu
+- fixes cigumo/krvi#42 - Clipping on Kazan Mines entrance (Stage 3)
+- fixes cigumo/krvi#96 - prevent tower holder hovering when touch is disabled
+- fixes cigumo/krvi#94 - disable hovering of powers/hero portrait when locked
+- pc: fixes leak in launcher view
+- pc: changes mouse pointer hiding mechanism
+- pc: fixes red flash on game launch on macOS
+
 ** 1.9.9.7.10 / 2020-09-15
 - pc: stage 17 background details
 - pc: fixes crash with keys and comic
