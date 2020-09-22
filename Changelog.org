@@ -1,4 +1,17 @@
 * Changelog - KRV PC
+** 1.9.9.9.0 / 2020-09-21
+- fixes cigumo/krvi#140 - Polyx path offset changes due to wider level
+- fixes cigumo/krvi#123 - tutorial - not able to build
+- fixes cigumo/krvi#133 - sfx mute does not affect war wagon
+- fixes cigumo/krvi#134 - selected hero persists when changing slot
+- fixes cigumo/krvi#108 - slot i18n layout details
+- pc: fixes stage15 background details (cigumo/krvi#98)
+- fixes cigumo/krvi#115 - encyclopedia/enemy: remove speed from specials
+- fixes cigumo/krvi#113 - encyclopedia cooldowns showing wrong values
+- fixes cigumo/krvi#111 - going from map to main menu plays splash screen sound effect
+- pc: fixes upgrades buttons spacing (cigumo/krvi#98)
+- fixes cigumo/krvi#45 - stage 15: a pointer for mercenaries
+
 ** 1.9.9.8.11 / 2020-09-17
 - pc: fixes launcher language not picked up correctly from config file
 - fixes cigumo/krvi#102 - Stables/Armory on Stage 15 not working
