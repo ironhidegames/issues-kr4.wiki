@@ -1,4 +1,27 @@
 * Changelog - KRV PC
+** 1.9.9.10.0 / 2020-09-29
+- fixes cigumo/krvi#119 - eiskalt ice peaks description: replace its by their
+- fixes cigumo/krvi#69 - description errors
+- fixes cigumo/krvi#162 - deep_devils tower range display
+- mitigates cigumo/krvi#122 - ultimate_hero_asra offset
+- fixes cigumo/krvi#163 - hero tramin barrage and flashbang sfx
+- fixes cigumo/krvi#168 - cannon_denas: cooldown and unblock_pay_description in stage 16 heroic/iron
+- fixes cigumo/krvi#169 - Goblirangs Angry Bee on flying enemies
+- fixes cigumo/krvi#166 - enemy alert badge flashes outside the terrain
+- fixes cigumo/krvi#127 - stage 6: can place reinforcements on top of bolgur
+- fixes cigumo/krvi#137 - wicked sisters' upgrade tooltip shows 0-0 damage
+- pc: smaller locks in hero room (cigumo/krvi#148)
+- fixes cigumo/krvi#35 - level select: stage game modes names not shown when locked
+- pc/map buttons: improve hover glow, change text outline to black (cigumo/krvi#148)
+- fixes cigumo/krvi#35 - level select: stage game modes names not shown when locked
+- reduce flicker of hero room description when hovering skills (cigumo/krvi#148)
+- pc: smaller locks in hero room (cigumo/krvi#148)
+- fixes cigumo/krvi#156 - configure right click as esc
+- fixes cigumo/krvi#157 - stage victory transition details
+- fixes cigumo/krvi#160 - map/options: change MAIN MENU button for QUIT
+- fixes cigumo/krvi#147 - Loop sfx and mute
+- fixes cigumo/krvi#149 - encyclopedia information issues
+
 ** 1.9.9.9.0 / 2020-09-21
 - fixes cigumo/krvi#140 - Polyx path offset changes due to wider level
 - fixes cigumo/krvi#123 - tutorial - not able to build
