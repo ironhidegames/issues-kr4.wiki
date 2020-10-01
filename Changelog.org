@@ -1,4 +1,16 @@
 * Changelog - KRV PC
+** v1.9.9.12 - Mac AppStore (1.9.912) / 2020-10-01
+- pc: fixes mac gamecenter initialization
+- pc: updates mac appstore icon with rounded corners
+
+** v1.9.9.11.1-demo / 2020-10-01
+- pc: updates VS build version
+- pc: updates demo build version
+- updates i18n strings for EN and KO (AerisDraco, Sunnydaler) and figures in other languages
+- pc: updates credits
+- progress cigumo/krvi#171 - suggested skill name changes
+- updates tower room stats, focuses on rate/range for Deep Devils and Swamp Thing (rel #172)
+
 ** 1.9.9.10.0 / 2020-09-29
 - fixes cigumo/krvi#119 - eiskalt ice peaks description: replace its by their
 - fixes cigumo/krvi#69 - description errors
