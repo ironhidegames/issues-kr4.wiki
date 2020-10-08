@@ -1,4 +1,23 @@
 * Changelog - KRV PC
+** v1.9.9.13 / 2020-10-08
+- fixes cigumo/krvi#145 - adjust safe_nodes_to_exit for all skills in PC
+- fixes cigumo/krvi#167 - last rally point data of a tower holder is not discard upon selling
+- fixes cigumo/krvi#206 - beresad ultimate mod offset for amphiptere
+- fixes cigumo/krvi#76 - prevent oloch and jigou from casting skills on the move
+- fixes cigumo/krvi#131 - pc: barracks not showing current range when selected
+- fixes cigumo/krvi#161 - arcane_magus shouldn't cast teleport when possessed
+- fixes cigumo/krvi#203 - Hero Tank's expendables block range
+- fixes cigumo/krvi#174 - doom tank's ultimate damage reduced to the description values 
+- fixes cigumo/krvi#144 - reduces screen shake amount for PC
+- fixes cigumo/krvi#200 - fixes left Wyvern hole mask for pc
+- fixes cigumo/krvi#180 - allow upgrading locked towers pre-installed in level 
+- fixes cigumo/krvi#204 - heroes relocking / ayo sb 
+- fixes cigumo/krvi#184 - Doom Tank Ultimate - shows up and disappears inside the screen at 16:9
+- fixes cigumo/krvi#197 - tower hovering happens when changing the rally point / Birk
+- fixes cigumo/krvi#199 - selecting tower with hero selected leaves both the pointer and the hero rally point / Beta-Knight
+- fixes cigumo/krvi#201 - level select locked modes tooltip stays on the screen when clicked / Grunty
+- pc: adds deco animations in the map
+
 ** v1.9.9.12 - Mac AppStore (1.9.912) / 2020-10-01
 - pc: fixes mac gamecenter initialization
 - pc: updates mac appstore icon with rounded corners
