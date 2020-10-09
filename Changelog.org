@@ -1,4 +1,10 @@
 * Changelog - KRV PC
+** v1.9.9.14 / 2020-10-08
+- fixes cigumo/krvi#214 - relocking heroes/towers after playing heroic/iron stages
+- refactors cigumo/krvi#180 - allowing yet to be unlocked towers in a level
+- fixes cigumo/krvi#193 - Goonies can be place inside the cave in stage 1 / Birk
+- fixes cigumo/krvi#212 - no tower available in tutorial stage
+
 ** v1.9.9.13 / 2020-10-08
 - fixes cigumo/krvi#145 - adjust safe_nodes_to_exit for all skills in PC
 - fixes cigumo/krvi#167 - last rally point data of a tower holder is not discard upon selling
