@@ -1,14 +1,14 @@
 * Manually configure keyboard shortcuts
 
-Manually edit config.plist file in your save game dir with a text editor and add a new dict called shortcuts, and map each shortcut name to the values of the keys in the table below. Close the game before editing the file. 
+Manually edit config.plist file in your save game dir with a text editor and add a new dict called shortcuts, and map each shortcut name to the **values** of the keys in the table below. Close the game before editing the file. 
 
 Available key bindings: 
 
- - key_pow_1 : soul impact power key, defaults to 1
- - key_pow_2 : reinforcements key, defaults to 2
- - key_pow_3 : hero ultimate key, defaults to 3
- - key_hero_1 : main hero rally point change, defaults to 4
- - key_wave : send next wave, defaults to w
+ - key_pow_1 : soul impact power key, defaults to KEY_1
+ - key_pow_2 : reinforcements key, defaults to KEY_2
+ - key_pow_3 : hero ultimate key, defaults to KEY_3
+ - key_hero_1 : main hero rally point change, defaults to KEY_4
+ - key_wave : send next wave, defaults to KEY_W
 
 What follows is an example mapping power 1 to Q, power 2 to W and power 3 to E, and next wave to TAB keys.
 
