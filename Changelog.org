@@ -1,4 +1,11 @@
 * Changelog - KRV PC
+** v1.9.9.16 / 2020-10-12
+- fixes cigumo/krvi#213 - Eiskalt skill description typo in zh-Hans
+- fixes cigumo/krvi#215 - stage14 taunt offset
+- fixes cigumo/krvi#216 - enemies can be stopped indefinitely at the end of the path
+- fixes cigumo/krvi#173 - next wave icon appears and tower menu gets closed
+- fixes texture crash with duplicated texture towerselect_powers_0050.png
+
 ** v1.9.9.15 / 2020-10-10
 - fixes bug that prevents adding towers in levels 9-11 heroic
 
