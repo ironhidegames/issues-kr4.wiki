@@ -1,4 +1,7 @@
 * Changelog - KRV PC
+** v1.9.9.17 / 2020-10-15
+- fixes cigumo/krvi#224 - achievements showing up after the game quits, not while playing
+
 ** v1.9.9.16 / 2020-10-12
 - fixes cigumo/krvi#213 - Eiskalt skill description typo in zh-Hans
 - fixes cigumo/krvi#215 - stage14 taunt offset
