@@ -1,4 +1,6 @@
 * Changelog - KRV PC
+Public link: http://ironhi.de/b/3k4ZRcv
+
 ** v1.9.9.17 / 2020-10-15
 - fixes cigumo/krvi#224 - achievements showing up after the game quits, not while playing
 
