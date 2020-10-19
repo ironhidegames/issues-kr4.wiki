@@ -10,3 +10,8 @@ https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-d
 - 64bit Windows: https://aka.ms/vs/16/release/vc_redist.x64.exe
 - 32bit Windows: https://aka.ms/vs/16/release/vc_redist.x86.exe 
 
+** Can't send the next wave 
+If the next wave button that sends the wave can't be pressed it's because you're clicking on a badge that shows there is a button outside the screen. KRV levels are all widescreen and if your screen is not wide enough to fit it you can always pan the level by clicking over the background and dragging to the sides, like this: 
+
+[[https://i.ibb.co/6bdJfzB/kr4-pan-to-see-the-wave-button-mov.gif]]
+
