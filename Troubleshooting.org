@@ -5,6 +5,7 @@ The Steam client takes care of installing them the first time you run the game, 
 The first thing to try is rebooting your computer and reinstall the game via Steam. 
 
 If the problem persists you can install the packages manually from Microsoft:
+
 [[https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads]]
 
 - 64bit Windows: [[https://aka.ms/vs/16/release/vc_redist.x64.exe]]
