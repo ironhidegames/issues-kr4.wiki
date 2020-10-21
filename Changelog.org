@@ -1,10 +1,32 @@
 * Changelog - KRV PC
 Public link: [[http://ironhi.de/b/3k4ZRcv]]
 
+** v1.9.9.19 / 2020-10-21 (steam)
+- pc: leaves backups of invalid save game files
+- fixes cigumo/krvi#256 - Presto log achievement (not fully localized yet)
+- fixes cigumo/krvi#232 - pc: Bolgur gold steal
+- fixes cigumo/krvi#237 - Typo: Lightseeker encyclopedia (en)
+- fixes cigumo/krvi#242 - pc: power shortcuts not disabled on victory/defeat screen
+- fixes cigumo/krvi#255 - eiskalt freeze power on level 10 iron crashes
+- fixes cigumo/krvi#221 - anurians jump counts corpses and flying enemies
+- fixes cigumo/krvi#246 - camera shaking when selecting some towers in stage 16
+- fixes cigumo/krvi#218 - quick menu does not hide when clicking the tower
+- fixes cigumo/krvi#253 - save game files created in windows are deleted in mac
+- fixes cigumo/krvi#250 - some zh-Hans font size in Windows
+- fixes cigumo/krvi#234 - launcher: adjust with window scaling
+- pc: fixes map wave animations cooldown
+- fixes cigumo/krvi#225 - reduce the small panning of the screen at 16:9
+- mitigates cigumo/krvi#229 - level panning is not obvious
+
+** v1.9.9.18 / 2020-10-17 (macappstore)
+- pc: updates mac appstore version
+- updates pt achievements i18n strings
+- adds Victoria to credits
+
 ** v1.9.9.17 / 2020-10-15
 - fixes cigumo/krvi#224 - achievements showing up after the game quits, not while playing
 
-** v1.9.9.16 / 2020-10-12
+** v1.9.9.16 / 2020-10-12 (first steam release)
 - fixes cigumo/krvi#213 - Eiskalt skill description typo in zh-Hans
 - fixes cigumo/krvi#215 - stage14 taunt offset
 - fixes cigumo/krvi#216 - enemies can be stopped indefinitely at the end of the path
