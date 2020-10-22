@@ -1,6 +1,6 @@
 For people that lost their save games here is a list with different progress levels (no achievements): 
 - [Level 6 won](https://github.com/cigumo/krvi/raw/master/kr4-savegame-level-06.zip)
-- [Level 11 won](https://github.com/cigumo/krvi/raw/master/kr4-savegame-level-06.zip)
+- [Level 11 won](https://github.com/cigumo/krvi/raw/master/kr4-savegame-level-11.zip)
 - [Level 16 won](https://github.com/cigumo/krvi/raw/master/kr4-savegame-level-16.zip)
 - [Fully unlocked](https://github.com/cigumo/krvi/raw/master/kr4-savegame-all-levels.zip)
 
