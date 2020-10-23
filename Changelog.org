@@ -1,6 +1,9 @@
 * Changelog - KRV PC
 Public link: [[http://ironhi.de/b/3k4ZRcv]]
 
+** v1.9.9.20 / 2020-10-23 (steam windows only)
+- fixes cigumo/krvi#268 - selected resolution does not work in windows with scaling larger than 100%
+
 ** v1.9.9.19 / 2020-10-21 (steam)
 - pc: leaves backups of invalid save game files
 - fixes cigumo/krvi#256 - Presto log achievement (not fully localized yet)
