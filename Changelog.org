@@ -1,6 +1,50 @@
 * Changelog - KRV PC
 Public link: [[http://ironhi.de/b/3k4ZRcv]]
 
+** v1.12.5.1.0-pc / 28-02-2022 (steam + mac appstore)
+- fixes cigumo/krvi#335 - top part of the victory banner missing
+- fixes cigumo/krvi#334 - shaolin does not make any sound while hitting enemies
+- fixes cigumo/krvi#332 - do not play taunt if hero is already selected
+- fixes cigumo/krvi#333 -  unlock levels displayed are wrong for Shaoling and Swamp Thing
+- fixes cigumo/krvi#332 -  Non-unlocked heroes can be selected by double clicking their portraits
+- pc: fixes button Y not sending key E in idle mode
+
+** v1.12.5.0.0-pc (beta)
+- fixes cigumo/krvi#296 - Shaolin Temple's previsualization is wrong
+- fixes cigumo/krvi#298 - Rise of the Dragon instakill pots should not activate without enemies in range
+- fixes cigumo/krvi#317 - mogwai2 duplicates after 3.0s even when no water is near.
+- fix intimidation remove on death
+- fixes cigumo/krvi#328 - updates fix to proper leave just one flag pending and prevent showing pending flags before animations run
+- fixes cigumo/krvi#325 - Cursed Bargain enemies have no SFX
+- working on cigumo/krvi#311 - Interrupts Leap Dragons when flying into safe nodes
+- fixes cigumo/krvi#281 - apex shard running in the wrong direction (pc only)
+- fixes cigumo/krvi#55 - map: extra red dot appears on the road to Denas' Castle (stage 15)
+- fixes cigumo/krvi#296 - Shaolin Temple's previsualization is wrong
+- fixes cigumo/krvi#298 - Rise of the Dragon instakill pots should not activate without enemies in range
+- fixes cigumo/krvi#317 - mogwai2 duplicates after 3.0s even when no water is near.
+- mitigates cigumo/krvi#331 - key navigation in upgrades is erratic
+- fixes cigumo/krvi#328 - chinese levels in wrong state for some old file save games after chinese update
+- fix defalut level reward settings
+- add to cocosthread purchase
+- pc: fixes jacko ingame ultimate button image
+- fixes cigumo/krvi#328 - updates fix to proper leave just one flag pending and prevent showing pending flags before animations run
+- fixes cigumo/krvi#328 - chinese levels in wrong state for some old file save games after chinese update
+
+** v1.12.3.0.1-pc (beta)
+- pc: fixed localization improvements by AerisDraco and Sunnydaler
+- fixes crash dismissing difficulty selection dialog
+- fixes cigumo/krvi#288 - launcher does not identify monitors properly when all of them have the same name
+- fixes cigumo/krvi#326 - gold reward with early wave position changes with screen resolutions
+- fixes cigumo/krvi#313 - upgrade to level 2 shown in tutorials after pausing/resuming game or notification shown
+- fixes cigumo/krvi#314 - popping menus does not keep the last focused widget
+- fixes cigumo/krvi#322 - tower deselection bug on PC
+- fixes cigumo/krvi#316 - misc nav overrides
+- sunny adjusts korean language translation
+- add english translation fixes by aerisdraco
+- fixed Dragon King missing skulls property
+- add korean translation fixes
+- fixes cigumo/krvi#324 -  path in stage 25 (Dragon's Power) is not walkable for heroes
+
 ** v1.9.9.20 / 2020-10-23 (steam windows only)
 - fixes cigumo/krvi#268 - selected resolution does not work in windows with scaling larger than 100%
 
