@@ -1,5 +1,9 @@
 * Changelog - KRV PC
 Public link: [[http://ironhi.de/b/3k4ZRcv]]
+** v1.12.5.3.0-pc / 15-3-2022 (steam + mac appstore)
+- fixes cigumo/krvi#344 - impossible mode can be selected with return key even while locked
+- fixes cigumo/krvi#343 - arrow key stuck when dismissing options, hero room, etc.
+- fixes cigumo/krvi#55 - fixes crash due to wrong indexes left after fixing road
 
 ** v1.12.5.1.0-pc / 28-02-2022 (steam + mac appstore)
 - fixes cigumo/krvi#335 - top part of the victory banner missing
