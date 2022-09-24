@@ -1,5 +1,14 @@
 * Changelog - KRV PC
 Public link: [[http://ironhi.de/b/3k4ZRcv]]
+** v1.14.0.2 / 24-09-2022 (steam)
+- pc: updates cocos with mac prebuilts to fix NSConstantDictionary and chkstk_darwin issues
+- pc: more i18n fixes
+- fixes cigumo/krvi#361 - ignis elemental name not shown in infobar
+- pc: updates korean and english i18n / Sunnydaler, Mmlh
+- pc: updates steam library with universal binary
+- pc: updates ko i18n for ignis / sunnydaler
+- fixes cigumo/krvi#350 - stage 29: cannot rally in below top center holder / SuperFishy14
+- dinos comic english text typo in frame 4 / SuperFishy14
 
 ** v1.14.0.1 / 24-09-2022 (steam)
 - Dinos update!
