@@ -1,6 +1,13 @@
 * Changelog - KRV PC
 Public link: [[http://ironhi.de/b/3k4ZRcv]]
 
+** v1.14.1.0 / 26-09-2022 (steam beta)
+- pc: fixes resolutions to large when coming back from fullscreen in a scaled monitor
+- pc: fixes carnivorous plant node offset for PC
+- Tiki texture fix
+- Fix gems stages 
+- primal ravage credits updated
+
 ** v1.14.0.5 / 26-09-2022 (steam beta)
 - pc: fixes carnivorous plant node offset for PC
 
