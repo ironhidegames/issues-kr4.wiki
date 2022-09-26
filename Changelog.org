@@ -1,6 +1,9 @@
 * Changelog - KRV PC
 Public link: [[http://ironhi.de/b/3k4ZRcv]]
 
+** v1.14.0.6 / 26-09-2022 (steam beta)
+- pc: fixes carnivorous plant node offset for PC
+
 ** v1.14.0.4 / 25-09-2022 (steam beta)
 - updates english localization with suggestions from Mmhl
 - adds overflow shrink setting for achievement titles in achievements room
