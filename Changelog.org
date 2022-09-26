@@ -1,6 +1,20 @@
 * Changelog - KRV PC
 Public link: [[http://ironhi.de/b/3k4ZRcv]]
-** v1.14.0.2 / 24-09-2022 (steam)
+
+** v1.14.0.4 / 25-09-2022 (steam beta)
+- updates english localization with suggestions from Mmhl
+- adds overflow shrink setting for achievement titles in achievements room
+- pc: taller encyclopedia description and specials
+- level 31: fixes top cave cover images anchor and position
+- aa: enables achievement resubmission by tapping the icon in the achievements room
+- removes boss from level 31 heroic
+- fixes KO line breaks in level select descriptions of levels 30 and 31
+- aa: fixes logo subtitle in ja/ko/ru/zh not hiding properly when showing slots
+- aa: increases encyclopedia description height
+- aa: updates localization
+- changes dinos_ignis_altar_level1 decal modifier damage type to physical
+
+** v1.14.0.2 / 24-09-2022 (steam beta)
 - pc: updates cocos with mac prebuilts to fix NSConstantDictionary and chkstk_darwin issues
 - pc: more i18n fixes
 - fixes cigumo/krvi#361 - ignis elemental name not shown in infobar
@@ -10,7 +24,7 @@ Public link: [[http://ironhi.de/b/3k4ZRcv]]
 - fixes cigumo/krvi#350 - stage 29: cannot rally in below top center holder / SuperFishy14
 - dinos comic english text typo in frame 4 / SuperFishy14
 
-** v1.14.0.1 / 24-09-2022 (steam)
+** v1.14.0.1 / 24-09-2022 (steam beta)
 - Dinos update!
 - Improved resolution detection and selection in the launcher
 
