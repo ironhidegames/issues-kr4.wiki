@@ -1,7 +1,19 @@
 * Changelog - KRV PC
 Public link: [[http://ironhi.de/b/3k4ZRcv]]
 
-** v1.14.1.0 / 26-09-2022 (steam beta)
+** v1.14.2.0 / 29-09-2022 (steam)
+- pc/i18n: fixes Grosh ulitmate description in RU
+- pc: updates localization issues
+- korean localization updated
+- pterodactyl dwarf drop without delay
+- defensive logic for paladin swap crash in lightseeker camps
+- raptor instakill disabled while possessed by masoleum
+- main menu buttons touch feedback animation
+- velociraptor spawned from egg inherits path from parent
+- Achievement trex 500
+- dinos defeat boss achievement reward adjusted
+
+** v1.14.1.0 / 26-09-2022 (steam release)
 - pc: fixes resolutions to large when coming back from fullscreen in a scaled monitor
 - pc: fixes carnivorous plant node offset for PC
 - Tiki texture fix
