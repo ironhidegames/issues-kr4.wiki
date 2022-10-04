@@ -1,6 +1,13 @@
 * Changelog - KRV PC
 Public link: [[http://ironhi.de/b/3k4ZRcv]]
 
+** v1.14.3.0 / 04-10-2022 (steam)
+-  fixed bug with hero grosh passive decreasing max health after activate/deactivate (cigumo/krvi#367)
+-  adjusts level path segments following mobile changes
+-  pterodactyl with dwarf stuck on invincibility after drop bug fix
+-  Stage31 tunnels fix
+-  Stage30 tunnels fix
+
 ** v1.14.2.0 / 29-09-2022 (steam)
 - pc/i18n: fixes Grosh ulitmate description in RU
 - pc: updates localization issues
