@@ -1,4 +1,4 @@
-* Changelog - KRV PC
+* Changelog - KRV
 Public link: [[http://ironhi.de/b/3k4ZRcv]]
 
 ** v1.15.03.150300 / 11-12-2023 (ios/android)
