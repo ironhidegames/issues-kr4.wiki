@@ -1,6 +1,16 @@
 * Changelog - KRV PC
 Public link: [[http://ironhi.de/b/3k4ZRcv]]
 
+** v1.15.03.150300 / 11-12-2023 (ios/android)
+- reverts accidental changes to level31_iron.plist
+
+** v1.15.02.150202 / 09-12-2023 (ios/android)
+- fix a bug with fallen ones info showing wrong damage
+- fix a bug with some towers not being affected by supreme architech upgrade
+
+** v1.15.0 / 07-12-2023 (ios/android)
+- Hammerhold DLC
+
 ** v1.14.3.0 / 04-10-2022 (steam)
 -  fixed bug with hero grosh passive decreasing max health after activate/deactivate (cigumo/krvi#367)
 -  adjusts level path segments following mobile changes
