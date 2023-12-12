@@ -11,8 +11,75 @@ Public link: [[http://ironhi.de/b/3k4ZRcv]]
 - fix a bug with fallen ones info showing wrong damage
 - fix a bug with some towers not being affected by supreme architech upgrade
 
-** v1.15.0 / 07-12-2023 (ios/android)
-- Hammerhold DLC
+** v1.15.0 / HAMMERHOLD CAMPAIGN / 07-12-2023 (ios/android)
+*List made by Mmlh, thank you!!*
+
+*** Mobile only
+- Selling towers now returns 100% rather than 70% of value before wave 1 starts.
+- Melting Furnace level 4 now correctly ignores 75 percentage points of armor.
+- Deep Devils' Reef now displays attack range rather than rally range when previewing the upgrade.
+
+*** PC only:
+- Great-T sounds are no longer missing.
+- Gerald no longer fails to spawn some of his boss wave.
+
+*** All platforms:
+**** Heroes:
+- Dianyun can now target flying with main attack, ricochet and Supreme Wave.
+- Dianyun now gains xp from his main attack.
+- Dianyun can now charge Chain Lightning while attacking.
+- Dianyun hero room stats fixed
+- Doom Tank's Expendables no longer stop to shoot while moving.
+- Tramin no longer targets flying enemies with his main attack.
+- Eiskalt no longer targets flying enemies with his main attack (this caused issues with him not dealing damage to some enemies and the graphical effects not being made for air explosions, only ground explosions).
+- Eiskalt hero room damage icon changed from sword to magic bolt.
+- Primal Ravage enemies are now coloured blue when affected by Eiskalt's slow.
+- Beresad's Hellfire effect now displays correctly on Amphipteres.
+- Beresad's Obliterate no longer targets bosses (without effect).
+- Enemies affected by Mortemis's Grim Presence now have a green glow.
+- Mortemis's Call of the Haunted no longer bypasses modifier immunity.
+- Oloch, Mortemis, and Eiskalt damage icons in the bottom bar changed from a sword to a magic bolt.
+- Oloch now has 40 minimum range due to a fixed typo (range _min fixed to range_min).
+- Grosh now deals the correct amount of damage with his hero spell rather than the intended damage being shifted by one level (level 0 dealing the level 3 damage, level 1 dealing the level 0 damage, level 2 dealing the level 1 damage and level 3 dealing the level 2 damage).
+
+**** Towers:
+- Selling abilities now returns gold.
+- Wicked Sisters' poison modifier is now affected by damage multipliers (including Master Architects, so free +10% damage).
+- Wicked Sisters' poison modifier is no longer overridden by other modifiers such as Hellion Trident burn.
+- Wicked Sisters, Orc Shaman, and Blazing Gem are now affected by Runes of Power.
+- Grim Cemetery's Cold Grip now slows 60% on all levels rather than being completely bugged.
+- Ignis altar puddles now stack damage.
+- Ignis Altar Elemental now is selected with a blue circle (used for allies) rather than a red circle (used for enemies).
+- Defective Engines is now affected by Bigger Bombs.
+- Tar Bomb and Defective Engines no longer target flying enemies.
+- Shaolin Temple now displays the effect of damage buffs.
+- Shaolin Temple is now affected by Master Architects.
+- Deep Devils' Reef tower room damage icon fixed.
+- Blazing Gem Destructo-Ray no longer targets bosses (without effect).
+- Swamp Thing ranged instakill no longer targets bosses (without effect).
+
+**** Enemies:
+- Ice Witch damage icon in bottom bar is now a bolt rather than a sword.
+- Winter Queen shadow and selection circle fixed.
+- Anurian invincibility shrines now will only trigger when allied units are in range.
+- Werewolves now regen in combat as well.
+- Quarry Workers now cannot dig anymore in circumstances where they should not be able to (fixes a bug where they would dig while being teleported by a plant in Primal Ravage and then get a massive speed boost and exit while buried).
+
+**** Localization:
+- Improvements to armor/magic res info in various new enemy notifications.
+- Spelling fix in Velociraptor notifcation.
+- Capitalization fix for Primal Ravage achievements.
+
+**** Misc:
+- (Allied) spiderlings on level 13 no longer give gold when killed.
+- Demon Guards no longer have lower death explosion damage than regular reinforcements (10 increased to 20 to match the rest, 40 increased to 50 with upgrade).
+- Pit Lord no longer targets flying enemies.
+- Level 31 boss wave is no longer stuck at the entrance.
+- Level 31 now allows you to place things on the boss path after the plants have been eaten.
+- Massive improvements to entrance/exit of paths in Primal Ravage with regards to placing heroes/spells etc.
+- Improvements to Primal Ravage tower holders to bring them closer to the path since they were further away than intended.
+- Improvements to Tesla Coil to hopefully make them trigger reliably.
+
 
 ** v1.14.3.0 / 04-10-2022 (steam)
 -  fixed bug with hero grosh passive decreasing max health after activate/deactivate (cigumo/krvi#367)
