@@ -1,6 +1,9 @@
 * Changelog - KRV
 Public link: [[http://ironhi.de/b/3k4ZRcv]]
 
+** v1.15.3.2 / 12-12-2023 (steam/epic/arcade)
+- fixes waterfalls in stages 23 and 24
+
 ** v1.15.03.150300 / 11-12-2023 (ios/android)
 - reverts accidental changes to level31_iron.plist
 
