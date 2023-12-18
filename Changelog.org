@@ -12,6 +12,7 @@ Public link: [[http://ironhi.de/b/3k4ZRcv]]
 - fix chaser swaping roads
 - add a way to force modifiers in inmmune modifiers units
 - fixes Leap dragon nodes to exit
+- fix ranged enemies attacking outside the screen and in ilegal nodes
 
 ** v1.15.3.2 / 12-12-2023 (steam/epic/arcade)
 - fixes waterfalls in stages 23 and 24
