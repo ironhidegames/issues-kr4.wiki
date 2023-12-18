@@ -1,6 +1,18 @@
 * Changelog - KRV
 Public link: [[http://ironhi.de/b/3k4ZRcv]]
 
+** v1.15.4.0 / 18-12-2023 (steam) - TESTING
+- fix a bug with sorcerer and invencible sheeps
+- fix a bug with isfet black swarm targeting flying units but not inflicting any dmg
+- fix a bug with mega knight in denas boss fight, mostly a crash on Android
+- fix swamp tower soldier assets and settings
+- fix memory leaks in skills and units
+- fix a bug with modifier stun
+- fix swamp moster bug in malik boss fight
+- fix chaser swaping roads
+- add a way to force modifiers in inmmune modifiers units
+- fixes Leap dragon nodes to exit
+
 ** v1.15.3.2 / 12-12-2023 (steam/epic/arcade)
 - fixes waterfalls in stages 23 and 24
 
