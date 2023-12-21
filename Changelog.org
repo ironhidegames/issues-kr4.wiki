@@ -1,5 +1,14 @@
 * Changelog - KRV
 
+** v1.15.4.2 / 21-12-2023 (android) - TESTING
+- removes android loading after cloud save unconditionally
+- fix https://github.com/ironhidegames/issues-kr4/issues/389 - Sandworm tower targets flying enemies 
+- fix spawn on ranged bug casting it several time if stunned - work around and not a general bug for the issue - falconeer
+- fix https://github.com/ironhidegames/issues-kr4/issues/396 - Crow goes back to the tower between enemies
+- fix https://github.com/ironhidegames/issues-kr4/issues/398 - Margosa defeats Malik one on one
+- fix a bug with area damage and flying units
+- fix Isfet attempts to use Polymorph on Ghosts but does not affect them.
+
 ** v1.15.4.0 / 18-12-2023 (steam) - TESTING
 - fix a bug with sorcerer and invencible sheeps
 - fix a bug with isfet black swarm targeting flying units but not inflicting any dmg
