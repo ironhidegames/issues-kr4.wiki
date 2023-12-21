@@ -1,5 +1,4 @@
 * Changelog - KRV
-Public link: [[http://ironhi.de/b/3k4ZRcv]]
 
 ** v1.15.4.0 / 18-12-2023 (steam) - TESTING
 - fix a bug with sorcerer and invencible sheeps
