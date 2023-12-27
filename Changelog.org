@@ -1,6 +1,6 @@
 * Changelog - KRV
 
-** v1.15.4.2 / 21-12-2023 (android/ios/steam) - TESTING
+** v1.15.4.2 / 21-12-2023 (android/ios/steam) - RELEASE
 - removes android loading after cloud save unconditionally (test fix for iron mode with wrong towers or crashes)
 - fix https://github.com/ironhidegames/issues-kr4/issues/389 - Sandworm tower targets flying enemies 
 - fix spawn on ranged bug casting it several time if stunned - work around and not a general bug for the issue - falconeer
