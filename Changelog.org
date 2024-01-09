@@ -1,5 +1,53 @@
 * Changelog - KRV
 
+** v.1.15.5.0 / 9-01-2024 (android/ios) - TESTING
+- fix expendables issue with djinni polimorph
+- increment hang time for an enemy to 15s
+- fix #416 : Zombies can spawn out of range
+- fix isfet bubbles fx last a bit longer than the pool fx.
+- fix #302 : disable wave flags while any action is active (rally change, powers, etc.)
+- fix #415 : Sandworms of the same level do not stack
+- fix #414 : Description of Sarcophagus in level 34 iron
+- fix #118 : hero naga damage alternates when attacking
+- margosa will not cast pet during a comic
+- configure mirage skill passive lifetime
+- pet skill will not start during comic
+- fix an issue with mirage and passive lifetime skill
+- fix #289 : soul impact cooldown reduction in Feast of Dammned upgrade
+- fix #301 : change troop aggro/engagement
+- lifetime skills will always be casted, fix #209 : Screecher bat's stun mod extends the lifetime of soldiers
+- fix #408 : Goblirangs do not aim at Falcons correctly
+- refactor necromancer skill, deprecate duplicated skills, fix #235
+- fix a crash with Dinayun main skill
+- fix a bug in node animated by layers stop all actions
+- fix #293 : Windmill return to spin after pauses
+- refix stun modifier problem with rotation
+- fix #306 : Gryphon Bombardier keeps attacking while affected by fear/intimidation
+- fix #380 : Offset when hitting flying enemies with Soul Impact
+- add a way to detect unwanted hanged enemies
+- fix leap dragon possible bug and create a way to detect a problem with skills being stopped all actions
+- refactor intimidation and stun to avoid never ending stages
+- remove hit vector in hero tank
+- fix #279 : reinforcements and heroes don't range if flying targets are very near
+- fix #211 : localization-Ja: Eiskalt's Japanese description is cut
+- fix #269 : enemy lich's bolt doom tank hit effect positions
+- fix #341 : Tutorial crashing on Impossible
+- fix #270 : infernal_portal's min target requirement (skill now check extra conditions in findCrowdsCandidates)
+- fix #258 : swamp thing shooter's stun upgrade cooldown reset
+- fix #236 : zh-Hans: Lust For Combat's description is wrong
+- fix #383 : Sandworm tower taunt sound when selecting tower in tower room is barely audible
+- fix #378 : Mortemis' skill description typo
+- fix #401 : Russhian translation for Rotten Forest
+- fix #291 : Spanish Localization errors in Deep Devils
+- fix #404 : Mirage boss dialogue english localization error
+- fix #251 : Swamp Thing and Wicked Sisters wrong prediction when enemies walk backward
+- fix #182 : Doom Tank Ultimate cast off the path
+- fix #125 : fixes warmonger tower soldiers not updating info bar damage
+- fix #406 : Juggernaut missiles target but cannot hit flying
+- fix #254 : units turned back from frogs can't be attacked
+- fix #305 : Towers sometimes randomly stop attacking
+- fix #400 : Jack O'Lantern ultimate does nothing at level 0
+
 ** v1.15.4.2 / 21-12-2023 (android/ios/steam) - RELEASE
 - removes android loading after cloud save unconditionally (test fix for iron mode with wrong towers or crashes)
 - fix https://github.com/ironhidegames/issues-kr4/issues/389 - Sandworm tower targets flying enemies 
