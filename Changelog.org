@@ -1,6 +1,9 @@
 * Changelog - KRV
 
-** v.1.15.5.0 / 9-01-2024 (android/ios) - TESTING
+** v.1.15.5.2 / 9-01-2024 (android/ios) - TESTING
+- reduces sandworm damage
+- fix #421 : Shatra omegaray tower pool 5 seems bugged
+- fix #422 : Explosion of Single Extinction is placed incorrectly on flying units 
 - fix expendables issue with djinni polimorph
 - increment hang time for an enemy to 15s
 - fix #416 : Zombies can spawn out of range
