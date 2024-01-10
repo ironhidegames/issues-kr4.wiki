@@ -1,5 +1,15 @@
 * Changelog - KRV
 
+** v1.15.5.4 / 10-01-24 (steam) - TESTING
+- reverts ironhidegames/issues-kr4#221 due to general fix in ironhidegames/issues-kr4#270 : anurians jump counts corpes and flying enemies
+- pc: removes genie lamp from stage 33 background
+- pc: fixes hovering over wave flags with action selected
+- pc: fixes stage 35 alric spawn sequence
+- fixes ironhidegames/issues-kr4#417 : adds node_offset_pc to stage 35 paths (fixes spawns, djinis spawn positions)
+- pc: fixes beta tester credits
+- pc: fixes stage 33 node_offset_pc for djinis and other enemies launched from custom spawner (ironhidegames/issues-kr4#417)
+- pc: fixes stage 33 path 0
+
 ** v.1.15.5.2 / 9-01-2024 (android/ios) - TESTING
 - reduces sandworm damage
 - fix #421 : Shatra omegaray tower pool 5 seems bugged
