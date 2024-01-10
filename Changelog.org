@@ -1,5 +1,10 @@
 * Changelog - KRV
 
+** v1.15.5.8 / 10-01-24 (steam) - TESTING
+fix https://github.com/ironhidegames/issues-kr4/issues/429 : add a way to target near points for valid paths around a tower
+fix https://github.com/ironhidegames/issues-kr4/issues/430 : Shatra abduction issues
+fix krtarget for midle position when enemies are away from path
+
 ** v1.15.5.6 / 10-01-24 (steam) - TESTING
 - pc: fix a missing roofs for archers for top houses in level 35
 - fixes ironhidegames/issues-kr4#427 : Mirage's launch_waves does not work on pc
