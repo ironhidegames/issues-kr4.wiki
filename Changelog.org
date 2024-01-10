@@ -1,5 +1,13 @@
 * Changelog - KRV
 
+** v1.15.5.6 / 10-01-24 (steam) - TESTING
+- pc: fix a missing roofs for archers for top houses in level 35
+- fixes ironhidegames/issues-kr4#427 : Mirage's launch_waves does not work on pc
+- fixes ironhidegames/issues-kr4#426 : updates pc i18n strings
+- fix a missing roofs for archers for top houses in level 35
+- fix https://github.com/ironhidegames/issues-kr4/issues/431 : Eiskalt's Avalanche ball explosion animation loops
+- fix djinii animation in stage 35
+
 ** v1.15.5.4 / 10-01-24 (steam) - TESTING
 - reverts ironhidegames/issues-kr4#221 due to general fix in ironhidegames/issues-kr4#270 : anurians jump counts corpes and flying enemies
 - pc: removes genie lamp from stage 33 background
