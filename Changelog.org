@@ -1,5 +1,9 @@
 * Changelog - KRV
 
+** v1.15.5.10 / 11-01-24 (steam) - TESTING
+- pc: adds encyclopedia specials for hammerhold enemies
+- fix a bug with stack modifiers in sandworm
+
 ** v1.15.5.8 / 10-01-24 (steam) - TESTING
 - fix https://github.com/ironhidegames/issues-kr4/issues/429 : add a way to target near points for valid paths around a tower
 - fix https://github.com/ironhidegames/issues-kr4/issues/430 : Shatra abduction issues
