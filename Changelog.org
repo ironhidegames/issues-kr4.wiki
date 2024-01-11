@@ -1,5 +1,8 @@
 * Changelog - KRV
 
+** v1.15.5.12 / 11-01-24 (ios/android) - TESTING
+- fix https://github.com/ironhidegames/issues-kr4/issues/433 : Shaolin use the flying attack animation when attacking Mirage
+
 ** v1.15.5.10 / 11-01-24 (steam) - TESTING
 - pc: adds encyclopedia specials for hammerhold enemies
 - fix a bug with stack modifiers in sandworm
