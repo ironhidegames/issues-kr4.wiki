@@ -22,3 +22,12 @@ If the next wave button that sends the wave can't be pressed it's because you're
 We're sorry to hear that. 
 Here are some [[https://github.com/cigumo/krvi/wiki/Lost-save-game][save games]] to use as a starting point. 
 The achievements you have on Steam will not be sync'd back into the game, but you will not lose them.
+
+** Getting logs from the game
+To capture the game logs you need to download and run DebugView
+https://live.sysinternals.com/Dbgview.exe
+
+1. Run DebugView.exe
+2. Launch the game and make it crash.
+3. In DebugView save the log and send it to us.
+
