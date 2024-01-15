@@ -1,5 +1,21 @@
 * Changelog - KRV
 
+** v1.15.5.14: TBD
+- fixes #233 : localize vsync
+- fixes #339 : Ice Peaks and Avalanche/Frosty interacting weirdly with Dwarven Gate path
+- fix #441 : Sand Mystics do not hit flying heroes
+- improve black cloud targeting
+- fix #75 : objects not picking up target's path
+- fix tidal wave wrong path - now it will target target path instead of random
+- fix #165 : Ice Witch's ranged attack can abort Jigou's glacial_form
+- fix #158 : infernal mage bullet offset
+- fix #290 : Angry Bee and Search_type NORMAL
+- fix #438 : Troll tower won't let you buy mercenaries immediately
+- fix #439 : Selection hitbox does not change for polymorphed flying units
+- fix #424 : Doom Tank ult is very inconsistent
+- tower tooltipo titles in lower case with first letter uppercase
+- add humans sounds for other humnans in sandstorm update
+
 ** v1.15.5.12 / 11-01-24 (ios/android) - TESTING
 - fix https://github.com/ironhidegames/issues-kr4/issues/433 : Shaolin use the flying attack animation when attacking Mirage
 
