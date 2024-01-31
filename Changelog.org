@@ -1,6 +1,29 @@
 * Changelog - KRV
 
-** v1.15.5.14: TBD
+** v1.15.6.2 / 11-01-24 (ios/android/steam : TESTING
+- updates localization for EMBER_LORDS_MAGE_LEVEL4 and TOWER_ROTTEN_FOREST_LEVEL4 descriptions
+- ajuste de return dmg bigganrang
+- fixes de rebalance
+- fix https://github.com/ironhidegames/issues-kr4/issues/445
+- adds android specific implementation of stack trace printer
+- changes how towers are configured when starting an Iron mode stage
+- logs non-fatal to crashlytics when a save game cannot be loaded but exists
+- adds stack trace reporting to specific stopAllAction calls that are bogus
+- damage area red hot adjustment
+- wicked sisters adjustment
+- rebalance muscle gain, rotten lvl4 dmg
+- balance changes
+- tower rebalance
+- add area damage to heat missiles skill in hero tank
+- fix https://github.com/ironhidegames/issues-kr4/issues/409
+- fix https://github.com/ironhidegames/issues-kr4/issues/413
+- fix https://github.com/ironhidegames/issues-kr4/issues/370
+- fix https://github.com/ironhidegames/issues-kr4/issues/350#issuecomment-1896314908
+- fix https://github.com/ironhidegames/issues-kr4/issues/385
+- fix https://github.com/ironhidegames/issues-kr4/issues/70
+- fix a possible hang enemy with shadow jump skill
+- improve finding nodes with enemies in paths
+- fixes ironhidegames/issues-kr4#353 : store tip shown in apple arcade version
 - fixes #233 : localize vsync
 - fixes #339 : Ice Peaks and Avalanche/Frosty interacting weirdly with Dwarven Gate path
 - fix #441 : Sand Mystics do not hit flying heroes
