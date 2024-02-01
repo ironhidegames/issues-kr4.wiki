@@ -1,6 +1,9 @@
 * Changelog - KRV
 
-** v1.15.6.2 / 11-01-24 (ios/android/steam : TESTING
+** v1.15.6.4 / 01-02-2024 (ios/android/steam) : TESTING
+- refactoring stringToUpper, stringToLower, capitalizeFirstLetter
+- updates i18n on PC EMBER_LORDS_MAGE_LEVEL4 and TOWER_ROTTEN_FOREST_LEVEL4 descriptions
+- fixes ironhidegames/issues-kr4#446 : Graphical glitch stage 34 on PC
 - updates localization for EMBER_LORDS_MAGE_LEVEL4 and TOWER_ROTTEN_FOREST_LEVEL4 descriptions
 - ajuste de return dmg bigganrang
 - fixes de rebalance
