@@ -2,6 +2,7 @@
 
 ** v1.15.6.6 / 01-02-2024 (ios/android/steam) : TESTING
 - fixes caps for tremor tower skills
+- fixes orc shaman healing roots modifier tick_time
 - refactoring stringToUpper, stringToLower, capitalizeFirstLetter
 - updates i18n on PC EMBER_LORDS_MAGE_LEVEL4 and TOWER_ROTTEN_FOREST_LEVEL4 descriptions
 - fixes ironhidegames/issues-kr4#446 : Graphical glitch stage 34 on PC
