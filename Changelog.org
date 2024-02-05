@@ -1,6 +1,6 @@
 * Changelog - KRV
 
-** v1.15.6.8 / 05-02-2024 (ios/android/steam) : TESTING
+** v1.15.6.8 / 05-02-2024 (ios/android/steam) : RELEASE
 - fix https://github.com/ironhidegames/issues-kr4/issues/448
 
 ** v1.15.6.6 / 01-02-2024 (ios/android/steam) : TESTING
