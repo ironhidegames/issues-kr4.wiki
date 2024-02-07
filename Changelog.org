@@ -1,4 +1,8 @@
 * Changelog - KRV
+** v1.15.7.2 / 07-02-2024 (ios/android/steam) : TESTING
+- updates i18n for mage, deep devils, warmonger archers
+- fix https://github.com/ironhidegames/issues-kr4/issues/449
+- fix https://github.com/ironhidegames/issues-kr4/issues/379
 
 ** v1.15.6.8 / 05-02-2024 (ios/android/steam) : RELEASE
 - fix https://github.com/ironhidegames/issues-kr4/issues/448
