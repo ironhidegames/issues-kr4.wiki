@@ -1,5 +1,6 @@
 * Changelog - KRV
-** v1.15.7.2 / 07-02-2024 (ios/android/steam) : TESTING
+** v1.15.7.4 / 08-02-2024 (ios/android/steam) : TESTING
+- fix getClosestNodeDistanceFromEnemyToNodeInPath and pathHasEnemies detecting dead units
 - updates i18n for mage, deep devils, warmonger archers
 - fix https://github.com/ironhidegames/issues-kr4/issues/449
 - fix https://github.com/ironhidegames/issues-kr4/issues/379
