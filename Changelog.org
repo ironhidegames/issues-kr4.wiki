@@ -1,4 +1,9 @@
 * Changelog - KRV
+** v1.15.7.10 / 05-03-2024 (android/ios/steam) : TESTING
+- fix https://github.com/ironhidegames/issues-kr4/issues/458
+- fix set facing bug while spawning
+- fix https://github.com/ironhidegames/issues-kr4/issues/452
+
 ** v1.15.7.8 / 28-02-2024 (android/ios/steam) : TESTING
 - fix https://github.com/ironhidegames/issues-kr4/issues/450
 - fix a bug with rotten forest double modifier for slow
