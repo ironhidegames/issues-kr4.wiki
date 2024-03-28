@@ -1,4 +1,8 @@
 * Changelog - KRV
+
+** v.1.15.7.14 / 28-03-2024 (android)
+- fix android bug with carnivorous plant + veznan wrath power 
+
 ** v.1.15.7.12 / 28-03-2024 (mac appstore/e2w ios/epic/xiaomi)
 - fix https://github.com/ironhidegames/issues-kr4/issues/459
 
