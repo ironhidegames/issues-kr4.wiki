@@ -1,5 +1,8 @@
 * Changelog - KRV
-** v1.15.7.10 / 05-03-2024 (android/ios/steam) : TESTING
+** v.1.15.7.12 / 28-03-2024 (mac appstore/e2w ios/epic/xiaomi)
+- fix https://github.com/ironhidegames/issues-kr4/issues/459
+
+** v1.15.7.10 / 05-03-2024 (android/ios/steam) : RELEASE
 - fix https://github.com/ironhidegames/issues-kr4/issues/458
 - fix set facing bug while spawning
 - fix https://github.com/ironhidegames/issues-kr4/issues/452
