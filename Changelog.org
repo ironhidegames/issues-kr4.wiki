@@ -1,5 +1,104 @@
 * Changelog - KRV
 
+** v1.16.1.2 / 13-09-2024 (steam/appstore/epic) : TESTING
+- fix crash in crash in Blachthorne barrel shot (fix crash giveGold from cluster)
+- change fans localize in credits
+- fixes https://github.com/ironhidegames/issues-kr4/issues/486 : mask over heroes
+- add bottom info ogre launched better crew
+- fix #484 Defective Engines does not work
+
+** v1.16.0.56 / 02-09-2024 (steam) : Release
+- fixes stage 38 pc grids after river is unlocked
+- adds missing pc masks for stage 39 bottom
+
+** v1.16.0.54 / 28-08-2024 (steam/appstore/epic) : Release Candidate
+- pc: updates i18n for encyclopedia specials
+- fix sound hit tower ogre goblin slonger
+
+** v1.16.0.52 / 27-08-2024 (steam) : TESTING
+- adds ogre launched info portrait
+- pc: updates i18n encyclopedia specials
+- Fix spectro boss not showing damage
+- Fix hanged captain showing 0-0 damage
+- Fix tower pirates better crew upgrade not affecting barrel unit
+- add bottom info ogres lunched and lucerna spectre
+- fix tower ogre show rally and range
+- cannot silence instakill megalodon and deep king
+- add push notifications android permission
+- adjusts pirates music volumes
+- rushing monkeys not run on flying enemies
+- add beta testers to credits
+- fix move taunt tower ogre level 4
+- updates i18n
+- pc: fixes pirate stages paths metadata
+- pc: limits bucaneer sounds to 2 instances at the same time
+- pc: fixes ogre shipwreck change rally taunt for level 4
+- pc: fixes stage 38 grid (blocks in middle of roads on left side)
+- refactors offer items margins in shop
+- fixes comic 17: removes Blackthorne foot
+
+** v1.16.0.50 / 21-08-2024 (steam) : TESTING
+- increases separation between dlc offers in shop
+- pc: fixes ogre shpwreck and buccaneer sounds missing on Windows
+- updates zh i18n
+
+** v1.16.0.46 / 20-08-2024 (steam) : TESTING
+- Update pirates dlc offer image
+- pc: adds megalodon to encyclopedia
+- pc: updates localization files
+- pc: adds new buccaneer sounds (from KR2)
+- Cleaned runes of power upgrade from damned crew
+- Fix Lucerna's damned crew targetting unblockable units
+- Fix win/defeat for bosses (win and defeat appearing at the same time)
+- Fix bucaneer sounds
+- Fix ogres tower bigger bombs upgrade
+- Fix ogres tower musketeer not showing applied Targeting system
+- Fix runes of power for orcs tower
+- fixes z order of stage 41 iron/heroic caged bosses animations
+- adds missing main skill marker for hammermage
+- pc: fixes iron mode tower not unlocked in main campaign shown as locked in the quick menu
+- pc: fixes hero room GET IT button sound fx
+- adds macaque tower block over image
+- pc: prevents a wave flag below a quick menu button from closing it on hover
+- pc: keep achievements dlc badges after purchasing the dlc
+- fixes enemy notifications don't have exclamation mark
+- fixes stage 41: barges and masks for paths 8,9
+- pc: prevents pirates dlc unlock cards from showing in non premium
+- removes main from pirates_soldier_ogre_cook
+
+** v1.16.00.44 (steam) : TESTING
+- fixes instakill damage in encyclopedia
+- arcade: unlocks pirates dlc when winning the main campaign
+- i18n: updates Soeurs Megeres
+- arcade: unlocks pirates dlc when winning the main campaign
+- encyclopedia: adds instakill label in damage line as well
+- mobile premium: remvoes fillers in hero room
+
+** v1.16.00.40 (steam) : TESTING
+- pc: moves map water sparks outside the pirate islands
+- encyclopedia: fixes boom baboom, hanged captain special description
+- pc: fixes hero lucerna power pointer
+- pc: updates stage 37 background
+- encyclopedia: updates pirates_ogres_level4 damage and cooldown
+- adds missing main skill marker for hammermage
+- i18n: changes slow cooldown in spanish from Bajo to Lento
+- pc: ads encyclopedia override for tower cooldown
+- mobile: fixes compilation for apple arcade
+- mobile: fixes encyclopedia paging
+- mobile: updates encyclopedia assets
+- pc: updates encyclopedia images
+- pc: fixes encyclopedia stats for Black Corsair
+- pc: shows dlc as OWNED in Steam shop popup
+- pc: adds missing ogg sounds
+- pc: adds missing hero_lucerna assets
+- pc: fixes path unlocking in Pirate Kings levels
+- pc: adds lucerna menu bar portrait
+
+** v.1.16.0.36 / 10-08-2024 (steam) : TESTING
+- fix https://github.com/ironhidegames/issues-kr4/issues/245 : Cluster attacks do not work close to start
+- initial Pirate Kings DLC release
+
+
 ** v.1.15.7.14 / 28-03-2024 (android)
 - fix android bug with carnivorous plant + veznan wrath power 
 
