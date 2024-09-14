@@ -1,5 +1,8 @@
 * Changelog - KRV
 
+** v1.16.1.4 / 13-09-2024 (steam/appstore/epic) : TESTING
+- fixes bottom info ogre launched better crew... again
+
 ** v1.16.1.2 / 13-09-2024 (steam/appstore/epic) : TESTING
 - fix crash in crash in Blachthorne barrel shot (fix crash giveGold from cluster)
 - change fans localize in credits
