@@ -1,5 +1,14 @@
 * Changelog - KRV
 
+** v1.16.2.6 / 13-09-2024 (steam/appstore/epic) : TESTING
+- fix ignis single extinction, not adding or substracting damageReceiveMultiplier, multipliy and divide
+- fixes https://github.com/ironhidegames/issues-kr4/issues/500 : add target army forgiffication for fix posession with this
+- fixes https://github.com/ironhidegames/issues-kr4/issues/494 : fix hanged captain possesion with blackthorne
+- fixes https://github.com/ironhidegames/issues-kr4/issues/491 : fix lucerna and mausoleum exclude targets
+- fixes https://github.com/ironhidegames/issues-kr4/issues/498 : Towers cannot be built on (some) levels with pre built towers
+- adds modifiers to enemy hung non-fatal report
+- adds i18n overrides for Xiaomi (Chinese censorship requirements)
+
 ** v1.16.1.4 / 13-09-2024 (steam/appstore/epic) : TESTING
 - fixes bottom info ogre launched better crew... again
 
