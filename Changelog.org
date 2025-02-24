@@ -1,5 +1,68 @@
 * Changelog - KRV
 
+** v1.16.3.0 / 24-02-2025 (steam) : TESTING
+- fixes https://github.com/ironhidegames/issues-kr4/issues/338
+- fixes https://github.com/ironhidegames/issues-kr4/issues/521 - HeroTank crash when spawning soldiers near path start
+- fixes https://github.com/ironhidegames/issues-kr4/issues/478
+- fixes https://github.com/ironhidegames/issues-kr4/issues/476
+- fixes https://github.com/ironhidegames/issues-kr4/issues/169
+- fixes https://github.com/ironhidegames/issues-kr4/issues/495
+- fixes https://github.com/ironhidegames/issues-kr4/issues/485
+- fixes https://github.com/ironhidegames/issues-kr4/issues/463
+- fixes https://github.com/ironhidegames/issues-kr4/issues/482
+- fixes https://github.com/ironhidegames/issues-kr4/issues/470
+- fixes https://github.com/ironhidegames/issues-kr4/issues/372 - windows plist malformed in notifications/tips
+- fixes https://github.com/ironhidegames/issues-kr4/issues/27 - desktop stage art glitches stages 6 and 10
+- fixes https://github.com/ironhidegames/issues-kr4/issues/90 - Beresad ult displays incorrectly
+- fixes https://github.com/ironhidegames/issues-kr4/issues/510 - oloch ultimate moves when casted in path 3
+- fixes https://github.com/ironhidegames/issues-kr4/issues/512 - unwalkable spots in pc grids stages 37, 41
+- fixes https://github.com/ironhidegames/issues-kr4/issues/468 - adjust enemies health in encyclopedia with current difficulty
+- fixes https://github.com/ironhidegames/issues-kr4/issues/355 : oe ligature missing in ObelixPro
+- fixes https://github.com/ironhidegames/issues-kr4/issues/503 - show instakill in infobar instead of None
+- fixes https://github.com/ironhidegames/issues-kr4/issues/355 : oe ligature missing in ObelixPro
+- fixes https://github.com/ironhidegames/issues-kr4/issues/178 - disappearing holder banners
+- fixes https://github.com/ironhidegames/issues-kr4/issues/497 - texture detail in stage 37
+- fixes https://github.com/ironhidegames/issues-kr4/issues/479
+- fixes https://github.com/ironhidegames/issues-kr4/issues/499
+- fixes https://github.com/ironhidegames/issues-kr4/issues/501
+- fixes https://github.com/ironhidegames/issues-kr4/issues/506
+- fixes https://github.com/ironhidegames/issues-kr4/issues/504
+- fixes https://github.com/ironhidegames/issues-kr4/issues/507
+- fixes https://github.com/ironhidegames/issues-kr4/issues/505
+- fixes https://github.com/ironhidegames/issues-kr4/issues/514
+- fixes https://github.com/ironhidegames/issues-kr4/issues/496
+- fixes https://github.com/ironhidegames/issues-kr4/issues/515
+- pc: enables circular tower hover image
+- pc: heavy refactor of pointer handling when switching between mouse/joystick/keyboard
+- pc: recovers from broken save game with empty tips key in notifications
+- pc: improves mouse pointer tracking speed with joystick
+- pc: improves encyclopedia navigation, changes page change sound
+- pc: shows loading background 1 when opening tutorial
+- pc: recovers nearest tower after a snow golem is removed in stages 20-22
+- pc: implements dynamic navigation mode for stages where towers are removed during the fight and overrides cannot be used (stages 20-22)
+- pc: fixes stage 11 left cave mask width
+- pc: refactors wave flag tooltips positioning using anchor points
+- pc: fixes hero/tower room help tooltip positions
+- pc: fixes focus when popping hero/tower room help
+- pc: prevents equipping a locked tower in tower room
+- pc: fixes tower room equipped towers navigation
+- pc: fixes navigation in upgrades room with custom overrides
+- pc: fixes dismissing map rooms help with controller
+- removes borders from comic 15 images (pirates dlc)
+- pc: fixes stage 11 freeze hover image missing
+- pc: fixes stage 16 taunt balloon positions
+- pc: fixes crash in FocusNav
+- pc: customizes tower nav overrides
+- pc: fixes stage 19 taunt balloon position
+- pc: fixes stage 41 gold steal parrot position
+- pc: fixes stage 41 secondary paths 2,3,4 missing
+- pc: prevents fog pseudo-towers from being hovered/focused
+- pc: fixes tower ember lords terrain hover
+- fixes taunt positions in stages 37, 41
+- stage 32: fixes taunts positions to work both in pc
+- fixes KRUIMapUpgradesItem submit with keys
+- refactor: moves the grid modifications by Macaque and Blackthorne from units_settings th the level campaign plists
+
 ** v1.16.2.6 / 13-09-2024 (steam/appstore/epic) : TESTING
 - fix ignis single extinction, not adding or substracting damageReceiveMultiplier, multipliy and divide
 - fixes https://github.com/ironhidegames/issues-kr4/issues/500 : add target army forgiffication for fix posession with this
