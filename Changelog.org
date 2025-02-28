@@ -3,6 +3,8 @@
 ** v1.16.3.4 / 28-02-2025 (steam) : TESTING
 - partial fix for https://github.com/ironhidegames/issues-kr4/issues/474 - traming, dianyun unique id stun
 - fixes https://github.com/ironhidegames/issues-kr4/issues/525 - instakill missing in encyclopedia for Polyx and Hanged Captain
+- pc: fixes navigation overrides in upgrades room
+- pc: changes widget navigation distance calculation to use dyn nav algorithm
 - pc: nav override in hero room done/reset buttons
 - pc: disables mouse listener that reverts pointer
 - pc: focus nav override for briefing difficulty button
