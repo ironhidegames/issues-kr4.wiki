@@ -1,5 +1,23 @@
 * Changelog - KRV
 
+** v1.16.3.8 / 11-03-2025 (steam) : TESTING
+- adds limit_instances to bucaneer range attack sounds
+- pc: increases worm_nest_buy_skill sound
+- adds missing instakill damage to deep king info
+- fix stun id modifiers
+- pc: fixes tower sell sounds not working when using keys/controller
+- pc: updates russian localization
+- pc: fixes quickmenu not showing tooltip on second opening
+- pc: adds proxies for scramInfobar and others in KRGameplayScene
+- pc: fixes tower rally snapping outside range
+- pc: fixes Winter Queen tower block not focusable
+- pc: improve navigation by making  dyn nav distance wider
+- pc: fixes unreachable top item in quickmenu for level 4 towers
+- pc: re-enables navigation after end cutscenes
+- fixes https://github.com/ironhidegames/issues-kr4/issues/525 - tower worm damage in encyclopedia
+- fixes https://github.com/ironhidegames/issues-kr4/issues/364 - missing shadows in encyclopedia, green dots in some towers
+
+
 ** v1.16.3.6 / 02-03-2025 (steam) : TESTING
 - fixes https://github.com/ironhidegames/issues-kr4/issues/527 - stage 41 masks offset and zorder with holders
 - pc: improves navigation in tower and hero rooms
