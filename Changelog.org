@@ -1,5 +1,5 @@
 * Changelog - KRV
-** v1.16.3.10 / 23-04-2025 (steam) : TESTING
+** v1.16.3.12 / 24-04-2025 (steam) : TESTING
 - some desert eagle fixes - ironhidegames/kr4-issues#455
 - controller: changes how pointer behaves when selecting hero with shoulder buttons
 - controller: "Press any button" does not react to most buttons.
