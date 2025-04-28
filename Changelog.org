@@ -107,7 +107,7 @@
 - fixes KRUIMapUpgradesItem submit with keys
 - refactor: moves the grid modifications by Macaque and Blackthorne from units_settings th the level campaign plists
 
-** v1.16.2.6 / 13-09-2024 (steam/appstore/epic) : TESTING
+** v1.16.2.6 / 13-09-2024 (steam/appstore/epic) : RELEASED
 - fix ignis single extinction, not adding or substracting damageReceiveMultiplier, multipliy and divide
 - fixes https://github.com/ironhidegames/issues-kr4/issues/500 : add target army forgiffication for fix posession with this
 - fixes https://github.com/ironhidegames/issues-kr4/issues/494 : fix hanged captain possesion with blackthorne
