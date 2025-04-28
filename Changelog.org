@@ -1,5 +1,5 @@
 * Changelog - KRV
-** v1.16.3.14 / 25-04-2025 (steam) : TESTING
+** v1.16.3.14 / 25-04-2025 (steam) : RELEASED 28-04-2025
 - restores pointer behaviour when selecting hero with keys
 
 ** v1.16.3.12 / 24-04-2025 (steam) : TESTING
